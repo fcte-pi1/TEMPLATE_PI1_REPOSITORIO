@@ -1,4 +1,4 @@
-# PI1 Toolkit — geração de PDFs
+# PI1 Toolkit - geração de PDFs
 
 O `toolkit_proj_integrador.py` gera PDFs dos documentos Markdown do repositório do Projeto Integrador 1.
 
@@ -51,7 +51,7 @@ Os identificadores disponíveis são `1`, `2`, `3`, `4.1`, `4.2`, `4.3`, `4.4`, 
 
 ## Geração do PDF da EAP
 
-O comando abaixo executa todo o processo da Estrutura Analítica do Produto:
+O comando abaixo executa todo o processo de criação da entrega da Estrutura Analítica do Produto a partir do arquivo `docs/eap.csv`:
 
 ```bash
 python toolkit_proj_integrador.py pdf 3
@@ -59,22 +59,22 @@ python toolkit_proj_integrador.py pdf 3
 
 O Toolkit lê `docs/eap.csv` (arquivo tabulado, separado por TAB), gera `docs/figs/diagrama_eap.png`, atualiza a referência da figura em `docs/3 - EAP.md` e compila o PDF. Portanto, o arquivo `eap.csv` deve estar em `docs/`.
 
+## Geração do PDF do cronograma
+
+- O cronograma deve ser criado pela equipe no GitHub Projects.
+- O comando ```python toolkit_proj_integrador.py pdf 5``` baixa as informações e cria o PDF correspondente, usando o GitHub Projects por meio do [GitHub CLI (`gh`)](https://cli.github.com/).
+- Para utilizar o GitHub CLI, execute os comandos abaixo uma vez antes de executar ```python toolkit_proj_integrador.py pdf 5```:
+
+```bash
+gh auth login
+gh auth refresh -h github.com -s read:project
+```
+
 ## Saída
 
-Por padrão, os PDFs são salvos em `docs/build/`. A orientação é retrato, exceto para o cronograma (`5`) e os documentos de testes (`7.1` a `7.5`), que são gerados em paisagem.
+Por padrão, os PDFs são salvos em `docs/build/`. A orientação de alguns documentos é retrato, e outros são gerados em paisagem.
 
 Linhas Markdown que começam exatamente com `> ` são tratadas como instruções aos alunos: permanecem no arquivo `.md`, mas são omitidas dos PDFs.
 
 Cada PDF recebe, ao final, um link para o commit `HEAD` do repositório. Para que esse link identifique a versão do conteúdo gerado, faça commit das alterações antes de gerar os PDFs.
 
-## Sincronização do cronograma
-
-A sincronização usa o GitHub Projects por meio do [GitHub CLI (`gh`)](https://cli.github.com/):
-
-```bash
-gh auth login
-gh auth refresh -h github.com -s read:project
-python toolkit_proj_integrador.py cronograma
-```
-
-O comando `sync` também está disponível como alternativa. A sincronização atualiza a seção automatizada do cronograma em `docs/5 - Cronograma.md`.

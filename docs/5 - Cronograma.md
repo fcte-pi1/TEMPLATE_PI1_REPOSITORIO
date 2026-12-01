@@ -1,17 +1,16 @@
 # Cronograma
 
-> Exporte as informações do GitHub Projects [em formato CSV](https://docs.github.com/en/issues/planning-and-tracking-with-projects/managing-your-project/exporting-your-projects-data), e [renderize em Markdown](https://www.google.com/search?q=convert+CSV+file+to+Markdown+table) no formato a seguir:
+> - O cronograma deve ser criado pela equipe no GitHub Projects.
+> - O comando ```python toolkit_proj_integrador.py pdf 5``` baixa as informações e cria o PDF correspondente, usando o GitHub Projects por meio do [GitHub CLI (`gh`)](https://cli.github.com/).
+> - Para utilizar o GitHub CLI, execute os comandos abaixo uma vez antes de executar ```python toolkit_proj_integrador.py pdf 5```:
+> 
+> ```bash
+> gh auth login
+> gh auth refresh -h github.com -s read:project
+> ```
 
-| **ID** | **Fase** | **Entrega** | **Tarefa** | **Início** | **Fim** | **Responsável** | **Predecessor** | **% de Exec.** | **Status** | **_Milestone_** |
-|:------:|:------:|:--------:|------------|-----------------|-----------------|--------------------|-----------------------|:-----------------:|-------------|---------------|
-| 1  |   |   |   |   |   |   |   |   |   |   |
-| 1.1  |   |   |   |   |   |   |   |   |   |   |
-| 2  |   |   |   |   |   |   |   |   |   |   |
-| ...  |   |   |   |   |   |   |   |   |   |   |
 
-<!-- PI1:BEGIN CRONOGRAMA -->
-<!-- Conteúdo gerado pelo PI1 Toolkit a partir do GitHub Projects. -->
-<!-- Predecessor e percentual de execução não são inferidos automaticamente. -->
+
 | ID | Tarefa | Subsistema | Responsável(is) | Predecessor(es) | Início | Conclusão | % execução | Status | Prioridade |
 |---|---|---|---|---|---|---|---:|---|---|
 | #6 | [Atividade 2.1.1](https://github.com/fcte-pi1/TEMPLATE_PI1_REPOSITORIO/issues/6) | Não definido |  |  |  |  |  | A Fazer |  |
@@ -22,4 +21,3 @@
 | #15 | [Implantar em ambiente de homologação](https://github.com/fcte-pi1/TEMPLATE_PI1_REPOSITORIO/issues/15) | Não definido | Lui Habl |  |  |  |  | A Fazer |  |
 | #16 | [Planejar e  executar testes funcionais em nível de sistema (E2E)](https://github.com/fcte-pi1/TEMPLATE_PI1_REPOSITORIO/issues/16) | Não definido | Lui Habl |  |  |  |  | A Fazer |  |
 | #18 | [Corrigir defeito 1.2.1](https://github.com/fcte-pi1/TEMPLATE_PI1_REPOSITORIO/issues/18) | Não definido | jupetrocchi |  |  |  |  | A Fazer |  |
-<!-- PI1:END CRONOGRAMA -->
