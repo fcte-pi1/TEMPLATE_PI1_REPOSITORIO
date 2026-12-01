@@ -1,6 +1,6 @@
 # Termo de Abertura do Projeto
 
-> Termo de abertura do projeto / Project Charter. Um documento publicado pelo iniciador ou patrocinador do projeto que autoriza formalmente a existência de um projeto e fornece ao gerente do projeto a autoridade para aplicar os recursos organizacionais nas atividades do projeto.
+> O **Termo de abertura do projeto** (_Project Charter_) é um documento publicado pelo iniciador ou patrocinador do projeto para autorizar formalmente a existência de um projeto, fornecendo ao gerente do projeto a autoridade para aplicar os recursos organizacionais nas atividades do projeto.
 
 ## Visão Geral do Projeto
 
@@ -14,13 +14,15 @@
 
 ### Objetivos
 
-> O que a grupo pretende obter com a realização do projeto. Descrever o que se pretende realizar para resolver o problema central ou explorar a oportunidade identificada. Para a correta definição do objetivo siga a regra "SMART":
+> O que a grupo pretende obter com a realização do projeto. Descrever o que se pretende realizar para resolver o problema central ou explorar a oportunidade identificada. Para a correta definição de cada objetivo indicado, siga a regra "SMART":
 >
 > - **_Specific_ (específico):** Deve ser redigido de forma clara, concisa e compreensiva;
 > - **_Measurable_ (mensurável):** O objetivo específico deve ser mensurável, ou seja, possível de ser medido por meio de um ou mais indicadores;
 > - **_Agreed_ (acordado):** Deve ser acordado com as partes interessadas, ou seja, as áreas envolvidas na empresa: P&D, Produção, Comercial, Marketing, Financeira, Jurídica, Manutenção, ambiental, entre outras;
 > - **_Realistic_ (realista):** Deve estar centrado na realidade, no que é possível de ser feito considerando as premissas e restrições existentes, como: orçamento e tempo;
 > - **_Time Bound_ (Limitado no tempo):** Deve ter um prazo determinado para sua finalização.
+>
+> **Observação:** isso não quer dizer que esta lista deve ter 5 objetivos, sendo um deles específico, outro mensurável etc. **Todos** os objetivos listados devem ser SMART: específicos, mensuráveis, acordados, realistas e limitados no tempo.
 
 ### Público-Alvo
 
@@ -53,24 +55,9 @@
 
 ### Orçamento estimado (R$)
 
-Discutam dentro da equipe a verba possível disponível para o desenvolvimento do projeto, com base na complexidade do projeto, na quantidade de membros e na realidade de cada um.
+> Discutam dentro da equipe a verba possível disponível para o desenvolvimento do projeto, com base na complexidade do projeto, na quantidade de membros e na realidade de cada um.
 
 ### Duração estimada (horas)
 
-Estimem com sinceridade o tempo a ser despendido no desenvolvimento do projeto, com base na complexidade do projeto, na quantidade de membros e na realidade de cada um.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+> Estimem com sinceridade o tempo a ser despendido no desenvolvimento do projeto, com base na complexidade do projeto, na quantidade de membros e na realidade de cada um.
 

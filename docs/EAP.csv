@@ -1,0 +1,28 @@
+﻿EAP	Title	Subsistema	Nível	Descrição	Função principal
+1	Sistema Automático de Presença	—	Produto	Sistema completo para registro automático de presença em sala de aula.	Todo o sistema
+1.1	Hardware	Hardware	Subsistema	Componentes eletrônicos responsáveis pela aquisição de imagens, processamento e comunicação.	Aquisição e processamento
+1.1.1	Raspberry Pi	Hardware	Componente	Unidade central de processamento do sistema.	Processamento
+1.1.2	Câmera	Hardware	Componente	Captura imagens dos estudantes na sala de aula.	Aquisição de imagens
+1.1.3	Cartão microSD	Hardware	Componente	Armazena o sistema operacional, aplicações e dados locais.	Armazenamento
+1.1.4	Interfaces e conexões	Hardware	Componente	Conexões e interfaces para comunicação entre os componentes.	Interconexão
+1.1.5	LEDs indicadores	Hardware	Componente	Indicam visualmente o estado de funcionamento do equipamento.	Sinalização
+1.2	Software	Software	Subsistema	Programas responsáveis pelo controle, identificação e registro de presença.	Controle e reconhecimento
+1.2.1	Sistema operacional	Software	Componente	Gerencia os recursos computacionais do Raspberry Pi.	Gerenciamento
+1.2.2	Módulo de captura	Software	Componente	Controla a câmera e realiza a aquisição de imagens.	Aquisição de imagens
+1.2.3	Módulo de detecção	Software	Componente	Localiza faces nas imagens capturadas.	Detecção facial
+1.2.4	Módulo de reconhecimento	Software	Componente	Identifica os estudantes a partir das características faciais.	Identificação
+1.2.5	Módulo de presença	Software	Componente	Aplica as regras para determinar e registrar a presença dos estudantes.	Registro de presença
+1.2.6	Banco de dados	Software	Componente	Armazena os cadastros necessários e os registros de presença.	Persistência de dados
+1.2.7	Módulo de comunicação	Software	Componente	Disponibiliza ou transmite os registros para sistemas externos.	Comunicação
+1.3	Estrutura mecânica	Estrutura	Subsistema	Elementos físicos de acondicionamento, posicionamento e fixação.	Acondicionamento e fixação
+1.3.1	Gabinete	Estrutura	Componente	Protege e acondiciona os componentes eletrônicos.	Proteção
+1.3.2	Suporte da câmera	Estrutura	Componente	Mantém a câmera na posição e orientação adequadas.	Posicionamento
+1.3.3	Suporte eletrônico	Estrutura	Componente	Permite a fixação do Raspberry Pi e de outros circuitos.	Fixação interna
+1.3.4	Sistema de fixação	Estrutura	Componente	Permite instalar o equipamento no local definido da sala.	Instalação
+1.3.5	Sistema de ventilação	Estrutura	Componente	Favorece a dissipação de calor e evita superaquecimento.	Gerenciamento térmico
+1.4	Fonte energética	Energia	Subsistema	Elementos responsáveis pelo armazenamento, condicionamento e distribuição de energia.	Alimentação elétrica
+1.4.1	Bateria	Energia	Componente	Armazena energia para alimentar o sistema.	Armazenamento de energia
+1.4.2	Circuito de recarga	Energia	Componente	Controla a recarga da bateria a partir de uma fonte externa.	Recarga
+1.4.3	Regulador de tensão	Energia	Componente	Adequa a tensão fornecida aos requisitos dos circuitos.	Condicionamento de energia
+1.4.4	Circuito de proteção	Energia	Componente	Protege a bateria e a carga contra condições elétricas inadequadas.	Proteção elétrica
+1.4.5	Monitoramento da bateria	Energia	Componente	Monitora o nível de carga e informa a condição da bateria.	Monitoramento energético

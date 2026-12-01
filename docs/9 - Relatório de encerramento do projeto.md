@@ -2,11 +2,11 @@
 
 ## Resumo executivo
 
-Ofereçam uma visão rápida e clara do projeto desenvolvido. O leitor terá informações como: descrição breve do projeto, principais requisitos, tecnologias necessárias, resultados obtidos e outras informações relevantes para apresentação.
+> Ofereçam uma visão rápida e clara do projeto desenvolvido. O leitor terá informações como: descrição breve do projeto, principais requisitos, tecnologias necessárias, resultados obtidos e outras informações relevantes para apresentação.
 
 ## Discussão de resultados
 
-Esta seção documenta as lições aprendidas de modo a aperfeiçoar os processos e evitar que os erros e problemas encontrados se repitam em futuros projetos.
+> Esta seção documenta as lições aprendidas de modo a aperfeiçoar os processos e evitar que os erros e problemas encontrados se repitam em futuros projetos.
 
 ### Planejado x realizado
 
@@ -19,12 +19,12 @@ Esta seção documenta as lições aprendidas de modo a aperfeiçoar os processo
 
 ### Recomendações para projetos futuros
 
-Insira o texto aqui
+> Insira o texto aqui
 
 ### Questões em aberto
 
-Insira o texto aqui
+> Insira o texto aqui
 
 ## Conclusões
 
-Concluam o documento com um breve resumo da discussão de resultados.
+> Concluam o documento com um breve resumo da discussão de resultados.

@@ -2,8 +2,6 @@
 
 > Obs.: o custo da mão de obra deve considerar o valor da hora de um estudante da UnB.
 
-- Fonte:
-
 | **Item de Custo**                                                    | **Qtde.** | **Previsto (R\$)** | **Realizado (R\$)** |
 |----------------------------------------------------------------------|-----------|-------------------|--------------------|
 | <span style="color: yellow;">**Mão de Obra**</span>                  |           |                   |                    |
