@@ -2,6 +2,9 @@
 .DS_Store
 .vscode
 
+build/
+docs/build/
+
 # Adicione outros arquivos a serem ignorados aqui
 # ...
 
