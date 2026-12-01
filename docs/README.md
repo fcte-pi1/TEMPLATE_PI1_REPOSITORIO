@@ -7,7 +7,7 @@
 ## Entregas
 
 - Realizem as entregas através da página da disciplina no Aprender.
-- Para gerar o PDF de cada entrega, leiam [docs/USO_TOOLKIT.md](docs/USO_TOOLKIT.md).
+- Para gerar o PDF de cada entrega, leiam [docs/USO_TOOLKIT.md](USO_TOOLKIT.md).
 
 ## Apresentação final
 
