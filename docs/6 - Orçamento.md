@@ -4,7 +4,7 @@
 
 - Fonte:
 
-| **Item de Custo**                                                    | **Qtde.** | **Previsto (R$)** | **Realizado (R$)** |
+| **Item de Custo**                                                    | **Qtde.** | **Previsto (R\$)** | **Realizado (R\$)** |
 |----------------------------------------------------------------------|-----------|-------------------|--------------------|
 | <span style="color: yellow;">**Mão de Obra**</span>                  |           |                   |                    |
 | Estudante                                                            |           |                   |                    |
@@ -12,7 +12,7 @@
 | Impressão 3D                                                         |           |                   |                    |
 | Marcenaria                                                           |           |                   |                    |
 | …                                                                    |           |                   |                    |
-| <span style="color: yellow;">****Equipamentos e Materiais****</span> |           |                   |                    |
+| <span style="color: yellow;">**Equipamentos e Materiais**</span> |           |                   |                    |
 | Madeira                                                              |           |                   |                    |
 | Sensor XXXX                                                          |           |                   |                    |
 | Bateria XXXX                                                         |           |                   |                    |
